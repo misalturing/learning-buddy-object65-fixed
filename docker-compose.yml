@@ -1,0 +1,9 @@
+services:
+  eval-app:
+    build:
+      context: .
+      args:
+        GEMINI_API_KEY: ${GEMINI_API_KEY}
+        GEMINI_MODEL: ${GEMINI_MODEL}
+    stdin_open: true
+    tty: true

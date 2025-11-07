@@ -1,0 +1,1 @@
+On my dashboard, it is displaying the email, but I want it to display the name instead. Additionally, for the onboarding quiz, I need to ask the student for their next exam date in dd/mm/yy format. This date will be used later for a timeline feature. Finally, I've noticed the name entered during onboarding isn't being saved to the database correctly.
